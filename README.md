@@ -4,7 +4,7 @@ A single-page site: `index.html` plus `photo.jpg`. No build step.
 
 ## Editing
 - Field notes, achievements, jobs, skills and "Off the clock" items are arrays in the `<script>` at the bottom of `index.html`. Add or edit an entry there.
-- Colours are CSS variables at the top of the file (`--bg`, `--peach`, `--ink`, `--coral`, ...).
+- Colours are CSS variables at the top of the file (`--bg`, `--peach`, `--ink`, `--rose`, `--accent`, ...).
 - Quick view link: add `#quick` to the end of the site address.
 
 ## Publishing on GitHub Pages

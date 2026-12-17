@@ -29,6 +29,7 @@ a{color:inherit}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 </head>
 <body>
 
@@ -78,7 +79,7 @@ body.quick #story,body.quick #hats,body.quick #teaching,body.quick #life,body.qu
 <h1>Many things QA</h1>
 <p class="lead">I’m a QA Lead with 15+ years across startups, product companies and software factories. Colleagues describe me as <b>curious, dedicated and respectful</b>, and that’s how I work: I ask the questions nobody has asked yet, I see quality through to release, and I treat everyone’s work with care.</p>
 <p class="meta">Buenos Aires, Argentina · Open to remote roles</p>
-<div class="cta"><a class="btn p" href="mailto:marialuciams89@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/maria-luc%C3%ADa-moreno-seoane-a6000821/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="cta"><a class="btn p cal" href="https://calendly.com/marialuciams89/30min" target="_blank" rel="noopener">Book a call</a><a class="btn" href="mailto:marialuciams89@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/maria-luc%C3%ADa-moreno-seoane-a6000821/" target="_blank" rel="noopener">LinkedIn</a></div>
 </div>
 <figure><img src="photo.jpg" alt="Portrait of Lucía Moreno, smiling"><figcaption><b>Currently</b>Lead QA at Design Manager</figcaption></figure>
 </div>
@@ -274,10 +275,11 @@ footer .fine{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-
 </style>
 <footer id="contact" class="band"><div class="wrap">
 <div><h2>Let’s talk about your QA team.</h2><p>I’m open to QA Lead and QA management roles, working remotely from Buenos Aires and comfortable with US time zones.</p></div>
-<div><div class="cta"><a class="btn p" href="mailto:marialuciams89@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/maria-luc%C3%ADa-moreno-seoane-a6000821/" target="_blank" rel="noopener">LinkedIn</a></div><span class="mail">marialuciams89@gmail.com</span></div>
+<div><div class="cta"><a class="btn p cal" href="https://calendly.com/marialuciams89/30min" target="_blank" rel="noopener">Book a call</a><a class="btn" href="mailto:marialuciams89@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/maria-luc%C3%ADa-moreno-seoane-a6000821/" target="_blank" rel="noopener">LinkedIn</a></div><span class="mail">marialuciams89@gmail.com</span></div>
 <div class="fine"><span>© 2026 Lucía Moreno</span><span>Hecho en Buenos Aires</span></div>
 </div></footer>
 
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -374,6 +376,7 @@ $('vQuick').addEventListener('click',()=>{location.hash='quick';setView(true,tru
 $('vFull').addEventListener('click',()=>{location.hash='full';setView(false,true)});
 addEventListener('hashchange',()=>{if(location.hash==='#quick')setView(true,true);if(location.hash==='#full')setView(false,true)});
 setView(location.hash==='#quick',false);
+document.querySelectorAll('a.cal').forEach(a=>a.addEventListener('click',e=>{if(window.Calendly&&Calendly.initPopupWidget){e.preventDefault();Calendly.initPopupWidget({url:a.href})}}));
 }
 </script>
 </body>
